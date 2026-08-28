@@ -91,7 +91,6 @@ a:visited {
 }
 
 .lista{
-    display: inline-block;
     color: var(--color-primary-dark);
     fill: currentColor;
     width: 26px;
@@ -105,6 +104,8 @@ a:visited {
     width: 100%;
     margin:0px;
     text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
     
 }
 
@@ -115,11 +116,72 @@ a:visited {
     padding: 20px 50px;
 
 }
-
+/*notifications */
 .profile-settings{
     display: flex;
-
+    justify-content: center;
+    align-items: center;
 }
+
+.profile-settings img{
+    margin-left: 30px;
+}
+
+img{
+    height: 50px;
+    background-color: var(--color-secondary);
+    border-radius: 50%;
+}
+
+.profile-settings p{
+    font-weight: bold;
+    margin: 0px 20px;
+}
+
+
+/*search */
+.search-bar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.search-bar label {
+    display: flex;
+    align-items: center;
+}
+
+.search-icon {
+    color: var(--color-primary-dark);
+    fill: currentColor;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.search-icon:hover{
+    opacity: .8;
+    transform: scale(1.1);
+}
+
+
+.search-bar input {
+    height: 30px;
+    width: clamp(200px,600px,800px);
+    border-radius: 20px;
+    border: 1px solid var(--color-primary-dark);
+    padding: 0 15px;
+    outline: none;
+}
+
+.search-bar input:focus {
+    border-color: var(--color-primary-dark);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+
 
 .low-header{
     display: flex;
@@ -129,7 +191,75 @@ a:visited {
 
 .profile-name{
     display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
 }
+
+/*profile*/
+
+.name-img{
+    display: flex;
+    flex-direction: column;
+}
+
+.name-img p{
+    display: inline-block;
+    margin-right: auto;
+}
+
+.profile-name img{
+    width: 80px;
+    height: 80px;
+}
+
+.profile-name div{
+    margin: 0px 10px;
+}
+
+
+/*buttons*/
+
+.buttons button {
+    padding: 12px 20px;
+    margin: 0 8px;
+    width: 120px;
+
+    border: none;
+    border-radius: 25px;
+
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    background-color: var(--color-primary);
+
+    cursor: pointer;
+
+    transition: 
+        transform 0.2s ease,
+        opacity 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.buttons button:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.buttons button:active {
+    transform: scale(0.98);
+}
+
+.buttons button:focus-visible {
+    outline: 3px solid rgba(0, 123, 255, 0.4);
+    outline-offset: 3px;
+}
+
+
+
+
+
 
 /* info main content */
 
@@ -140,6 +270,7 @@ a:visited {
     padding: 0px;
     margin: 0px;
     height: 100vh;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
 .cards {
